@@ -1,10 +1,9 @@
-
 {
- "name":"avatar-enterprise",
- "private":true,
- "scripts":{
-  "dev":"concurrently "npm run backend" "npm run dashboard"",
-  "backend":"node services/backend/server.js",
-  "dashboard":"next dev services/dashboard"
- }
+  "name": "avatar-enterprise",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run dashboard\"",
+    "backend": "node services/backend/server.js",
+    "dashboard": "next dev services/dashboard"
+  }
 }
